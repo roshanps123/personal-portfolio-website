@@ -1,0 +1,116 @@
+/* About page layout.
+   This file does NOT set any page background color. */
+
+/* Main wrapper */
+.about {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 140px 20px 70px; /* adjust if your navbar height differs */
+  background: transparent;
+}
+
+/* Centered "About me" block */
+.pg {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  background: transparent;
+  padding-top: 5px; /* creates the "gap" area above heading */
+}
+
+/* Divider SVG above heading */
+.about-divider {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.about-divider svg {
+  width: 44px;
+  height: 44px;
+  color: #111; /* black */
+}
+
+/* Heading */
+.pg h1 {
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.1;
+  margin: 0 0 2px;
+  font-weight: 800;
+  padding-top: 10px;
+  color: #111; /* match reference */
+}
+
+/* Paragraphs */
+.pg p {
+  margin: 0 auto 14px;
+  max-width: 850px;
+  line-height: 1.8;
+  font-size: 15px;
+  color: #6b6b6b;
+}
+
+/* Cards row */
+.cards {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+/* Single card */
+.aboutcard {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 18px 18px 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+.aboutcard .icon {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 10px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.aboutcard .icon svg {
+  width: 30px;
+  height: 30px;
+  color: #111;
+}
+
+.aboutcard h2 {
+  text-align: center;
+  margin: 6px 0 10px;
+  font-size: 22px;
+  font-weight: 800;
+  color: #111;
+}
+
+.aboutcard p {
+  margin: 0;
+  text-align: center;
+  line-height: 1.7;
+  font-size: 14px;
+  color: #6b6b6b;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .about {
+    padding-top: 120px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .aboutcard {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+}

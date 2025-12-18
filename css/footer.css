@@ -1,0 +1,111 @@
+/* BLACK FOOTER BAND (below hero) */
+.site-footer {
+  width: 100%;
+  background: #0b0b0b;
+  color: #fff;
+  padding: 70px 0 18px;
+}
+
+/* Main two-column footer row (text left, CTA right) */
+.footer-inner {
+  width: min(1200px, 92vw);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* Left paragraph */
+.footer-text {
+  flex: 1;
+  max-width: 520px;
+}
+
+.footer-text p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.footer-text .email {
+  display: inline-block;
+  margin-top: 6px;
+  color: rgba(255, 255, 255, 0.95);
+  font-weight: 700;
+}
+
+/* Right CTA (big text) */
+.footer-cta {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.footer-cta h2 {
+  margin: 0;
+  font-size: clamp(3.2rem, 6vw, 5.2rem);
+  font-weight: 900;
+  line-height: 0.92;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+
+/* Social row (bottom) */
+.footer-social {
+  width: min(1200px, 92vw);
+  margin: 24px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Each social item */
+.footer-social .social {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.98rem;
+}
+
+.footer-social .social i {
+  font-size: 1.15rem;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.footer-social .social:hover {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.footer-social .social:hover i {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+/* RESPONSIVE: column-reverse requirement */
+@media (max-width: 900px) {
+  .site-footer {
+    padding: 44px 0 16px;
+  }
+
+  .footer-inner {
+    flex-direction: column-reverse; /* as requested */
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .footer-cta {
+    justify-content: flex-start;
+  }
+
+  .footer-social {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 18px;
+  }
+}
